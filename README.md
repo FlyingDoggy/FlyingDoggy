@@ -49,7 +49,6 @@
 <a name="activity"></a>
 <h2>代码足迹</h2>
 
-<p>写一点代码，留一点足迹，再让吃豆人来收尾。</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-dark.svg">
@@ -74,6 +73,6 @@
 <a name="now"></a>
 <h2>最近在忙啥</h2>
 
-<p>在武汉坐牢。</p>
+<p>在合肥坐牢。</p>
 
 <br>
